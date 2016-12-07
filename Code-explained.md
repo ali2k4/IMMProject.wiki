@@ -1,4 +1,5 @@
 <strong>Displaying object code snippet:</strong>
+```
 awe.projections.add({ 
               id: 'menu_items',
               geometry: {shape: 'plane', height: 240, width: 240},
@@ -9,6 +10,7 @@ awe.projections.add({
                 color: 0x9999FF
               }
             }, {poi_id: 'marker'});
+```
 
 <strong>Adding video texture code snippet:</strong>
 texture: {path: 'assets/mau5v.webm'},

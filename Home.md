@@ -1,0 +1,5 @@
+Welcome to IMM AR project.
+
+AR based project that allows user to display information on the AR marker using their phone or computer camera. Since it is web based any one can have access to it. The idea is to allow others to market their material in a new and innovative way. This is a prototype of how one can achieve AR and what benefits it has. Running the AR through a web browser on a mobile device and desktop makes it easier for users to quickly gain access to information. Since this is a Prototype the more complete version of this project would be different from what user can view as of right now. Idea is to allow creators to save their AR markers and content into a database. This information is called up when the user visits the link to scan the AR marker using their web enabled device. So theoretically each creator will be able to save their content on the server and users/consumers will be able to access this information through one link or an HTML5 app for mobile devices.
+
+AWE.JS libraries are being used to enable the experience

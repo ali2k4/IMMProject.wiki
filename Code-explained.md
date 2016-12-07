@@ -49,6 +49,7 @@ window.addEventListener('object_clicked', function(e) {
 
 <strong>Switch statement used to introduce open and close menu intervals and placement of object:<strong>
 
+```
 switch (e.detail.projection_id) {
                 case 'menu_items':
                   if (!fadein_appear) {
@@ -73,3 +74,4 @@ switch (e.detail.projection_id) {
                       where: {id: 'ar_button_one'}
                     });
 
+```

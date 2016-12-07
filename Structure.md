@@ -3,14 +3,14 @@ Library used: awe.js
 Structure:
 
 <ul>
-  <li>main.html
-    <ul>
-      <li>includes arcontroller.js</li>
-    </ul>
-  </li>
   <li>Index.html
     <ul>
       <li>links to main.html</li>
+    </ul>
+  </li>
+  <li>main.html
+    <ul>
+      <li>includes arcontroller.js</li>
     </ul>
   </li>
   <li>arcontroller.js

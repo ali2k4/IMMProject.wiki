@@ -13,41 +13,47 @@ awe.projections.add({
 ```
 
 <strong>Adding video texture code snippet:</strong>
-texture: {path: 'assets/mau5v.webm'},
+```texture: {path: 'assets/mau5v.webm'},```
 Types of devices applicable:
-
+```
 awe.events.add([{
               id: 'ar_tracking_marker',
               device_types: {
                 pc: 1,
                 android: 1
               },
+```
 
 <strong>register() unregister() are watching for marker:</strong>
-
+```
 register: function(handler) {
                 window.addEventListener('ar_tracking_marker', handler, false);
               },
               unregister: function(handler) {
                 window.removeEventListener('ar_tracking_marker', handler, false);
               },
-
+```
 <strong>Run code once marker ‘64’ is discovered:</strong>
+```
 handler: function(event) {
                 if (event.detail) {
                   if (event.detail['64']) {
 	//code that displays pane
 }
 //else not open if not marker not seen
-
+```
 
 <strong>awe.js to update scene:</strong>
+```
 awe.scene_needs_rendering = 1
+```
 
 <strong>When object ‘pane’ is clicked:<strong>
+```
 window.addEventListener('object_clicked', function(e) {
 //switch statement
 }
+```
 
 <strong>Switch statement used to introduce open and close menu intervals and placement of object:<strong>
 

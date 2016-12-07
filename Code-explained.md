@@ -13,8 +13,11 @@ awe.projections.add({
 ```
 
 <strong>Adding video texture code snippet:</strong>
-```texture: {path: 'assets/mau5v.webm'},```
-Types of devices applicable:
+```
+texture: {path: 'assets/mau5v.webm'},
+```
+
+<strong>Types of devices applicable:</strong>
 ```
 awe.events.add([{
               id: 'ar_tracking_marker',

@@ -5,4 +5,5 @@ Laptop webcam reading the Marker and displaying projections ontop of the marker<
 <img src="https://github.com/ali2k4/IMMProject/blob/master/Project_images/markerreadpc.jpg" alt="Markerpc">
 
 Process reversed; projections through mobile camera <br />
+tested on Chrome only<br />
 <img src="https://github.com/ali2k4/IMMProject/blob/master/Project_images/onandroid.jpg" alt="Markeronpc">

@@ -16,7 +16,7 @@ awe.projections.add({
 ```
 texture: {path: 'assets/yourvideo.webm'},
 ```
-there are no videos in the repo (mau5v.webm) please download your own mp4/webm file
+there are no videos in the repo (mau5v.webm) please use your own mp4/webm file
 
 <strong>Types of devices applicable:</strong>
 ```
